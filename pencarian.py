@@ -307,9 +307,8 @@ def bfs(grid: Grid, start: Posisi, goal: Posisi, diagonal: bool = False) -> Hasi
     return _selesaikan(grid, hasil, t0)
 
 
-def jalankan_semua(grid: Grid, start: Posisi, goal: Posisi, diagonal: bool = False) -> list[Hasil]:
-    """Jalankan semua algoritma pada konfigurasi yang sama untuk perbandingan."""
-    h = "octile" if diagonal else "manhattan"
+def jalankan_semua(grid, start, goal, diagonal=False, nama_heuristik=None):
+    h = nama_heuristik or ("octile" if diagonal else "manhattan")
     return [
         a_star(grid, start, goal, h, diagonal),
         bfs(grid, start, goal, diagonal),
