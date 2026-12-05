@@ -1,11 +1,17 @@
 # UAS Kecerdasan Buatan - Robot Gudang: Pencarian Rute Cerdas
 
 **Kategori:** B. Intelligent Search
+
 **Mata kuliah:** Kecerdasan Buatan, Universitas Pamulang (Fakultas Ilmu Komputer)
+
 **Nama:** Adelya Revalina
+
 **NIM:** 241011403324
+
 **Kelas:** 05TPLP013
+
 **Dosen pengampu:** HARDIANSYAH S.Kom., M.M., M.Kom.
+
 **Tahun akademik:** 2026
 
 ## Deskripsi
