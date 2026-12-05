@@ -24,8 +24,8 @@ Algoritma yang diimplementasikan sendiri (tanpa pustaka pencarian jadi, tanpa AP
 | Dijkstra (UCS) | f(n) = g(n) | Ya |
 
 Fitur: peta 10x10 sampai 30x30, sel berbiaya berbeda, mode gerak 4 arah / 8 arah, heuristik Manhattan / Euclidean /
-Octile, log ekspansi node (g, h, f), slider simulasi langkah demi langkah, perbandingan algoritma, validasi input,
-peta acak, dan 7 skenario uji.
+Octile (dibatasi pada yang admissible untuk mode gerak terpilih), log ekspansi node (g, h, f), slider simulasi langkah
+demi langkah, perbandingan algoritma, validasi input, peta acak, dan 7 skenario uji.
 
 ## Struktur berkas
 
@@ -34,9 +34,12 @@ peta acak, dan 7 skenario uji.
 | `pencarian.py` | Modul inti AI: grid, algoritma, heuristik, parsing dan validasi peta |
 | `skenario.py` | 7 skenario uji beserta hasil yang dihitung manual |
 | `uji_skenario.py` | Menjalankan skenario dan menulis `hasil_pengujian.md` |
-| `test_pencarian.py` | Unit test (kebenaran jalur, optimalitas A* vs Dijkstra, validasi input) |
+| `test_pencarian.py` | 9 unit test (kebenaran jalur, optimalitas A* vs Dijkstra, validasi input) |
 | `app.py` | Antarmuka Streamlit |
+| `hasil_pengujian.md` | Tabel hasil pengujian skenario (untuk Bab IV laporan) |
+| `.streamlit/config.toml` | Pengaturan tema Streamlit |
 | `requirements.txt` | Dependensi |
+| `docs/` | Dokumen pendukung |
 
 ## Cara menjalankan
 
@@ -54,9 +57,17 @@ Aplikasi terbuka di browser (biasanya http://localhost:8501).
 ### Menjalankan pengujian
 
 ```bash
-python test_pencarian.py     # unit test
+python test_pencarian.py     # 9 unit test
 python uji_skenario.py       # tabel skenario -> hasil_pengujian.md (untuk Bab IV laporan)
 ```
+
+## Cara menggunakan aplikasi
+
+1. Pilih skenario bawaan atau buat peta acak di panel kiri, lalu atur arah gerak dan heuristik.
+2. Tab **Simulasi**: peta dapat diedit sebagai teks, pilih algoritma, geser slider untuk melihat urutan node yang
+   diperluas beserta nilai g, h, f.
+3. Tab **Perbandingan**: kinerja keempat algoritma pada peta yang sama.
+4. Tab **Pengujian Skenario**: 7 skenario uji dan kesesuaian hasilnya.
 
 ## Format peta
 
@@ -69,11 +80,17 @@ S.........      S = awal          . = lantai bebas (biaya 1)
 
 Setiap baris harus sama panjang; ukuran minimal 10x10, maksimal 30x30; tepat satu `S` dan satu `G`.
 
+## Hasil pengujian singkat
+
+Ketujuh skenario sesuai dengan hasil yang dihitung manual (lihat `hasil_pengujian.md`). Ukuran efisiensi utama adalah
+jumlah node yang diperluas; waktu eksekusi pada grid sekecil ini berfluktuasi sehingga tidak dijadikan dasar kesimpulan.
+
 ## Penggunaan AI generatif
 
 Proyek ini dikerjakan dengan bantuan Claude (Anthropic) sebagai alat bantu untuk menyusun kerangka kode
 (`pencarian.py`, `app.py`, skenario dan skrip pengujian), serta draf laporan. Seluruh kode ditinjau, dijalankan, dan
-dapat dijelaskan oleh pemilik proyek. Pernyataan lengkap ada pada laporan (Bab IV).
+dapat dijelaskan oleh pemilik proyek. Pernyataan lengkap ada pada laporan (Bab IV, subbab 4.8).
+
 
 ## Catatan
 
