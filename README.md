@@ -14,6 +14,8 @@
 
 **Tahun akademik:** 2026
 
+**Tautan:** https://uas-ai-241011403324-adelya-revalina.streamlit.app/
+
 ## Deskripsi
 
 Robot gudang harus berpindah dari titik awal **S** ke titik tujuan **G** pada denah berbentuk grid yang berisi
