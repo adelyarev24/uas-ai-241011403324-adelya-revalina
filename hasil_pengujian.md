@@ -16,31 +16,31 @@
 
 | Kode | Algoritma | Ditemukan | Langkah | Biaya | Node diperluas | Frontier maks | Waktu (ms) |
 |---|---|---|---|---|---|---|---|
-| S1 | A* (manhattan) | Ya | 18 | 18.00 | 19 | 17 | 0.227 |
-| S1 | BFS | Ya | 18 | 18.00 | 100 | 10 | 0.852 |
-| S1 | Greedy Best-First (manhattan) | Ya | 18 | 18.00 | 19 | 17 | 0.178 |
-| S1 | Dijkstra (UCS) | Ya | 18 | 18.00 | 100 | 10 | 0.686 |
-| S2 | A* (manhattan) | Ya | 27 | 27.00 | 60 | 15 | 0.471 |
-| S2 | BFS | Ya | 27 | 27.00 | 91 | 6 | 0.431 |
-| S2 | Greedy Best-First (manhattan) | Ya | 27 | 27.00 | 54 | 15 | 0.409 |
-| S2 | Dijkstra (UCS) | Ya | 27 | 27.00 | 91 | 6 | 0.640 |
-| S3 | A* (manhattan) | Ya | 23 | 23.00 | 52 | 42 | 0.471 |
-| S3 | BFS | Ya | 9 | 25.00 | 46 | 10 | 0.219 |
-| S3 | Greedy Best-First (manhattan) | Ya | 9 | 25.00 | 10 | 10 | 0.085 |
-| S3 | Dijkstra (UCS) | Ya | 23 | 23.00 | 96 | 14 | 0.956 |
-| S4 | A* (manhattan) | Ya | 54 | 54.00 | 55 | 1 | 0.423 |
-| S4 | BFS | Ya | 54 | 54.00 | 55 | 1 | 0.279 |
-| S4 | Greedy Best-First (manhattan) | Ya | 54 | 54.00 | 55 | 1 | 0.395 |
-| S4 | Dijkstra (UCS) | Ya | 54 | 54.00 | 55 | 1 | 0.372 |
-| S5 | A* (manhattan) | Tidak | - | - | 97 | 70 | 1.039 |
-| S5 | BFS | Tidak | - | - | 97 | 10 | 0.573 |
-| S5 | Greedy Best-First (manhattan) | Tidak | - | - | 97 | 17 | 0.827 |
-| S5 | Dijkstra (UCS) | Tidak | - | - | 97 | 10 | 0.780 |
-| S6 | A* (octile) | Ya | 9 | 12.73 | 10 | 35 | 0.378 |
-| S6 | BFS | Ya | 9 | 12.73 | 100 | 19 | 1.331 |
-| S6 | Greedy Best-First (octile) | Ya | 9 | 12.73 | 10 | 35 | 0.310 |
-| S6 | Dijkstra (UCS) | Ya | 9 | 12.73 | 100 | 23 | 1.787 |
-| S7 | A* (manhattan) | Ya | 15 | 15.00 | 35 | 17 | 0.327 |
-| S7 | BFS | Ya | 15 | 15.00 | 89 | 10 | 0.410 |
-| S7 | Greedy Best-First (manhattan) | Ya | 15 | 15.00 | 33 | 17 | 0.302 |
-| S7 | Dijkstra (UCS) | Ya | 15 | 15.00 | 89 | 10 | 0.589 |
+| S1 | A* (manhattan) | Ya | 18 | 18.00 | 19 | 17 | 0.826 |
+| S1 | BFS | Ya | 18 | 18.00 | 100 | 10 | 1.793 |
+| S1 | Greedy Best-First (manhattan) | Ya | 18 | 18.00 | 19 | 17 | 0.369 |
+| S1 | Dijkstra (UCS) | Ya | 18 | 18.00 | 100 | 10 | 1.521 |
+| S2 | A* (manhattan) | Ya | 27 | 27.00 | 60 | 15 | 17.504 |
+| S2 | BFS | Ya | 27 | 27.00 | 91 | 6 | 1.683 |
+| S2 | Greedy Best-First (manhattan) | Ya | 27 | 27.00 | 54 | 15 | 0.934 |
+| S2 | Dijkstra (UCS) | Ya | 27 | 27.00 | 91 | 6 | 1.527 |
+| S3 | A* (manhattan) | Ya | 23 | 23.00 | 52 | 42 | 1.427 |
+| S3 | BFS | Ya | 9 | 25.00 | 46 | 10 | 6.370 |
+| S3 | Greedy Best-First (manhattan) | Ya | 9 | 25.00 | 10 | 10 | 0.248 |
+| S3 | Dijkstra (UCS) | Ya | 23 | 23.00 | 96 | 14 | 1.718 |
+| S4 | A* (manhattan) | Ya | 54 | 54.00 | 55 | 1 | 0.806 |
+| S4 | BFS | Ya | 54 | 54.00 | 55 | 1 | 0.600 |
+| S4 | Greedy Best-First (manhattan) | Ya | 54 | 54.00 | 55 | 1 | 0.852 |
+| S4 | Dijkstra (UCS) | Ya | 54 | 54.00 | 55 | 1 | 0.858 |
+| S5 | A* (manhattan) | Tidak | - | - | 97 | 70 | 2.300 |
+| S5 | BFS | Tidak | - | - | 97 | 10 | 1.052 |
+| S5 | Greedy Best-First (manhattan) | Tidak | - | - | 97 | 17 | 4.978 |
+| S5 | Dijkstra (UCS) | Tidak | - | - | 97 | 10 | 1.389 |
+| S6 | A* (octile) | Ya | 9 | 12.73 | 10 | 35 | 0.720 |
+| S6 | BFS | Ya | 9 | 12.73 | 100 | 19 | 2.844 |
+| S6 | Greedy Best-First (octile) | Ya | 9 | 12.73 | 10 | 35 | 0.664 |
+| S6 | Dijkstra (UCS) | Ya | 9 | 12.73 | 100 | 23 | 3.690 |
+| S7 | A* (manhattan) | Ya | 15 | 15.00 | 35 | 17 | 0.748 |
+| S7 | BFS | Ya | 15 | 15.00 | 89 | 10 | 1.065 |
+| S7 | Greedy Best-First (manhattan) | Ya | 15 | 15.00 | 33 | 17 | 1.931 |
+| S7 | Dijkstra (UCS) | Ya | 15 | 15.00 | 89 | 10 | 22.219 |
