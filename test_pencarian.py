@@ -53,20 +53,19 @@ def test_astar_lebih_efisien_dari_dijkstra():
 
 
 def test_tanpa_jalur():
-    peta = PETA_KOSONG.replace(".........G", "........#G").replace(
-        "..........", ".........#", 1).splitlines()
     peta = ["S........."] + [".........."] * 7 + [".........#", "........#G"]
     g, s, t = parse_peta("\n".join(peta))
     for h in jalankan_semua(g, s, t):
         assert not h.ditemukan and h.node_diperluas == 97
 
 
-def test_greedy_bisa_tidak_optimal_tapi_valid():
+def test_greedy_tidak_optimal_pada_area_berat():
     from skenario import SKENARIO
-    sk = next(x for x in SKENARIO if x.kode == "S7")
+    sk = next(x for x in SKENARIO if x.kode == "S3")
     g, s, t = parse_peta(sk.peta)
     gr = greedy_best_first(g, s, t)
-    assert gr.ditemukan and gr.biaya >= a_star(g, s, t).biaya
+    assert gr.ditemukan
+    assert gr.biaya > a_star(g, s, t).biaya   # 25 > 23
 
 
 def _harus_error(fungsi, *args):
